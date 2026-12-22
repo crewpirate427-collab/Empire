@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WeatherX Nepal</title>
+  <link rel="stylesheet" href="/style.css/style.css">
+</head>
+<body>
+  <header>
+    <h1>🌦️ WeatherX Nepal</h1>
+    <p>Your weather, your location.</p>
+  </header>
+
+  <main>
+    <section class="search">
+      <input id="cityInput" placeholder="Search a city in Nepal">
+      <button id="searchBtn">Search</button>
+    </section>
+
+    <p id="status">Search for a city to see its weather.</p>
+
+    <section class="weather-card">
+      <h2 id="city">Kathmandu</h2>
+      <p id="condition">Weather information</p>
+      <h1 id="temperature">--°C</h1>
+      <div class="details">
+        <p>💧 Humidity: <span id="humidity">--</span>%</p>
+        <p>💨 Wind: <span id="wind">--</span> km/h</p>
+        <p>🌧️ Rain chance: <span id="rain">--</span>%</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>7-Day Forecast</h2>
+      <div id="forecast" class="forecast"></div>
+    </section>
+  </main>
+
+  <footer>
+    Weather data powered by Open-Meteo.
+  </footer>
+
+  <script src="script.js/script.js"></script>
+</body>
+</html>
+
